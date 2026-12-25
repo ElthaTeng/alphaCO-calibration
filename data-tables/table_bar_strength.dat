@@ -1,0 +1,70 @@
+························································
+Full table A.2 from Diaz-Garcia et al. (2015).
+························································
+IDL reading: 
+readcol,'aa_table_a2_diazgarcia_simon_2015.dat',galaxy,Qb,Qb_error_thick,Qb_error_thin,R_Qb,R_Qb_error_thick,R_Qb_error_thin,Qb_halo_corrected,R_Qb_halo_corrected,Qb_bar_only,R_Qb_bar_only,Qb_bar_only_halo_corrected,R_Qb_bar_only_halo_corrected,Qb_Speltincx08,Qb_Speltincx08_error_thick,Qb_Speltincx08_error_thin,QT_rbar,QT_rbar_error_thick,QT_rbar_error_thin,QT_halo_corrected_rbar,format='A,F,F,F,F,F,F,F,F,F,F,F,F,F,F,F,F,F,F,F',delim=' '
+························································
+Column 1: Galaxy identification. [galaxy]
+Column 2: Bar maximum gravitational torque. [Qb]
+Column 3: Uncertainty on the bar maximum gravitational torque associated with a thicker disk in de Grijs/Speltincx relation. [Qb_error_thick]
+Column 4: Uncertainty on the bar maximum gravitational torque associated with a thinner disk in de Grijs/Speltincx relation. [Qb_error_thin]
+Column 5: Bar maximum gravitational torque radius (arcsec). [R_Qb]
+Column 6: Uncertainty on the bar maximum gravitational torque radius associated with a thicker disk in de Grijs/Speltincx relation (arcsec). [R_Qb_error_thick]
+Column 7: Uncertainty on the bar maximum gravitational torque radius associated with a thinner disk in de Grijs/Speltincx relation (arcsec). [R_Qb_error_thin]
+Column 8: Bar maximum gravitational torque correcting for the dilution of the dark halo. [Qb_halo_corrected]
+Column 9: Bar maximum gravitational torque radius correcting for the dilution of the dark halo (arcsec). [R_Qb_halo_corrected]
+Column 10: Bar-only maximum gravitational torque. [Qb_bar_only]
+Column 11: Bar-only maximum gravitational torque radius (arcsec). [R_Qb_bar_only]
+Column 12: Bar-only maximum gravitational torque correcting also for the dilution of the dark halo. [Qb_bar_only_halo_corrected]
+Column 13: Bar-only maximum gravitational torque radius correcting also for the dilution of the dark halo (arcsec). [R_Qb_bar_only_halo_corrected]
+Column 14: Bar maximum gravitational torque using the relation from Speltincx et al. (2008). [Qb_Speltincx08]
+Column 15: Uncertainty on the bar maximum gravitational torque associated with a thicker disk in the relation from Speltincx et al. (2008). [Qb_Speltincx08_error_thick]
+Column 16: Uncertainty on the bar maximum gravitational torque associated with a thinner disk in the relation from Speltincx et al. (2008). [Qb_Speltincx08_error_thick]
+Column 17: Radial force profile evaluated at the end of the bar. [QT_rbar]
+Column 18: Uncertainty on the evaluation of the radial force profile at the end of the bar associated with a thicker disk in de Grijs/Speltincx relation (arcsec). [QT_rbar_error_thick]
+Column 19: Uncertainty on the evaluation of the radial force profile at the end of the bar associated with a thinner disk in de Grijs/Speltincx relation (arcsec). [QT_rbar_error_thin]
+Column 20: Halo-corrected radial force profile evaluated at the end of the bar. [QT_halo_corrected_rbar]
+························································
+galaxy Qb Qb_error_thick Qb_error_thin R_Qb(arcsec) R_Qb_error_thick(arcsec) R_Qb_error_thin(arcsec) Qb_halo_corrected R_Qb_halo_corrected(arcsec) Qb_bar_only R_Qb_bar_only(arcsec) Qb_bar_only_halo_corrected R_Qb_bar_only_halo_corrected(arcsec) Qb_Speltincx08 Qb_Speltincx08_error_thick Qb_Speltincx08_error_thin QT_rbar QT_rbar_error_thick QT_rbar_error_thin QT_halo_corrected_rbar
+IC1954 0.466 -0.032 0.019 3.75 -1.50 0.00 0.459 3.75 0.440 2.25 0.435 2.25 0.421 -0.031 0.033 0.338 -0.040 0.019 0.319
+IC5273 0.290 -0.033 0.014 12.75 0.00 0.00 0.270 12.75 0.261 12.75 0.243 12.75 0.247 -0.029 0.031 0.231 -0.022 0.009 0.201
+NGC0685 0.546 -0.041 0.025 6.75 -1.50 0.00 0.528 5.25 0.539 5.25 0.522 5.25 0.511 -0.043 0.051 0.337 -0.045 0.021 0.277
+NGC1087 x x x x x x x x x x x x x x x x x x x 
+NGC1097 0.254 -0.030 0.021 84.75 1.50 -3.00 -999.999 -999.999 0.205 72.75 -999.999 -999.999 0.257 -0.040 0.043 0.242 -0.027 0.018 -999.999
+NGC1300 0.580 -0.092 0.062 60.75 0.00 0.00 0.361 57.75 0.515 59.25 0.324 56.25 0.558 -0.121 0.127 0.362 -0.039 0.023 0.208
+NGC1317 x x x x x x x x x x x x x x x x x x x 
+NGC1365 0.389 -0.053 0.036 137.25 3.00 1.50 -999.999 -999.999 0.282 113.25 -999.999 -999.999 0.424 -0.073 0.064 0.389 -0.054 0.035 -999.999
+NGC1433 0.366 -0.132 0.023 69.75 13.50 0.00 0.303 66.75 0.253 59.25 0.219 56.25 0.390 -0.070 0.065 0.360 -0.128 0.020 0.290
+NGC1512 0.278 -0.097 0.012 66.75 0.00 0.00 0.204 56.25 0.235 57.75 0.178 53.25 0.285 -0.046 0.038 0.232 -0.061 0.007 0.152
+NGC1559 0.540 -0.053 0.025 6.75 0.00 0.00 -999.999 -999.999 0.514 8.25 -999.999 -999.999 0.438 -0.044 0.051 0.317 -0.019 0.010 -999.999
+NGC1566 0.189 -0.023 0.031 32.25 -1.50 0.00 0.185 30.75 0.169 30.75 0.166 30.75 0.189 -0.023 0.031 0.166 -0.024 0.030 0.161
+NGC1637 0.182 -0.022 0.011 20.25 0.00 0.00 0.167 20.25 0.168 15.75 0.159 15.75 0.173 -0.027 0.032 0.158 -0.019 0.013 0.140
+NGC2283 x x x x x x x x x x x x x x x x x x x 
+NGC2566 x x x x x x x x x x x x x x x x x x x 
+NGC2835 x x x x x x x x x x x x x x x x x x x 
+NGC2903 0.317 -0.058 0.040 62.25 0.00 0.00 0.290 62.25 0.291 59.25 0.269 54.75 0.270 -0.070 0.081 0.264 -0.040 0.026 0.239
+NGC3059 x x x x x x x x x x x x x x x x x x x 
+NGC3351 0.227 -0.058 0.012 51.75 -1.50 0.00 0.204 50.25 0.201 48.75 0.182 47.25 0.238 -0.035 0.037 0.169 -0.035 0.005 0.141
+NGC3507 0.237 -0.041 0.024 18.75 0.00 0.00 0.226 17.25 0.234 18.75 0.223 18.75 0.200 -0.051 0.053 0.172 -0.026 0.017 0.159
+NGC3511 x x x x x x x x x x x x x x x x x x x 
+NGC3626 0.098 -0.043 0.005 20.25 3.00 0.00 0.090 18.75 0.098 20.25 0.090 18.75 0.094 -0.021 0.019 0.051 -0.017 0.002 0.037
+NGC3627 0.376 -0.068 0.055 53.25 0.00 1.50 -999.999 -999.999 0.374 53.25 -999.999 -999.999 0.302 -0.076 0.093 0.205 -0.029 0.019 -999.999
+NGC4293 0.320 -0.068 0.013 48.75 1.50 0.00 0.304 48.75 0.303 59.25 0.290 48.75 0.324 -0.038 0.042 0.214 -0.047 0.006 0.190
+NGC4303 0.535 -0.074 0.037 42.75 0.00 1.50 -999.999 -999.999 0.242 32.25 -999.999 -999.999 0.416 -0.074 0.085 0.462 -0.050 0.021 -999.999
+NGC4321 0.320 -0.051 0.033 65.25 0.00 -1.50 0.295 63.75 0.216 59.25 0.200 59.25 0.296 -0.065 0.068 0.320 -0.050 0.033 0.295
+NGC4457 0.092 -0.019 0.002 30.75 -1.50 0.00 -999.999 -999.999 0.065 26.25 -999.999 -999.999 0.102 -0.012 0.013 0.091 -0.019 0.004 -999.999
+NGC4496A x x x x x x x x x x x x x x x x x x x 
+NGC4535 0.410 -0.074 0.038 38.25 -1.50 0.00 0.278 35.25 0.308 29.25 0.238 27.75 0.333 -0.071 0.087 0.409 -0.076 0.038 0.271
+NGC4536 0.237 -0.028 0.018 86.25 -1.50 -1.50 -999.999 -999.999 0.134 56.25 -999.999 -999.999 0.231 -0.041 0.035 0.222 -0.031 0.018 -999.999
+NGC4540 0.354 -0.025 0.012 6.75 0.00 0.00 0.285 6.75 0.324 6.75 0.261 6.75 0.307 -0.028 0.028 0.317 -0.031 0.014 0.200
+NGC4548 0.326 -0.084 0.016 53.25 -6.00 0.00 0.297 50.25 0.313 50.25 0.287 48.75 0.344 -0.049 0.050 0.242 -0.067 0.011 0.202
+NGC4569 x x x x x x x x x x x x x x x x x x x 
+NGC4731 1.233 -0.172 0.176 35.25 0.00 0.00 1.063 27.75 1.222 35.25 1.053 29.25 1.233 -0.174 0.176 0.840 -0.109 0.084 0.446
+NGC4781 0.398 -0.047 0.022 14.25 -1.50 0.00 0.381 14.25 0.409 14.25 0.391 14.25 0.322 -0.006 0.053 0.273 -0.042 0.020 0.252
+NGC4941 x x x x x x x x x x x x x x x x x x x 
+NGC5068 0.506 -0.050 0.028 14.25 -6.00 0.00 0.466 8.25 0.489 14.25 0.455 8.25 0.481 -0.043 0.048 0.277 -0.033 0.015 0.190
+NGC5134 0.471 -0.119 0.020 41.25 0.00 0.00 0.200 38.25 0.360 38.25 0.169 27.75 0.440 -0.061 0.061 0.440 -0.109 0.017 0.164
+NGC5248 0.138 -0.041 0.032 6.75 0.00 0.00 0.137 6.75 0.137 6.75 0.136 6.75 0.090 -0.038 0.056 0.065 -0.005 0.004 0.061
+NGC5643 x x x x x x x x x x x x x x x x x x x 
+NGC6300 x x x x x x x x x x x x x x x x x x x 
+NGC7496 0.556 -0.072 0.047 36.75 0.00 0.00 0.232 24.75 0.390 27.75 0.204 21.75 0.515 -0.088 0.096 0.536 -0.067 0.044 0.196
