@@ -1,6 +1,6 @@
 # alpha_CO calibration scripts
 
-The repository includes Jupyter Notebooks and data tables used for all the analyses in Teng et al. ([2024](https://doi.org/10.3847/1538-4357/ad10ae) & [2027](https://doi.org/)).   
+The repository includes Jupyter Notebooks and data tables used for all the $\alpha_\mathrm{CO}$ calibrations and analyses in Y.-H. Teng et al. ([2024](https://doi.org/10.3847/1538-4357/ad10ae) & [2027](https://elthateng.github.io/files/cross_scale_aco_accepted.pdf)).   
 
 
 ## Required Data
@@ -19,4 +19,4 @@ The developed CO-based alpha_CO prescriptions in Teng et al. (2024 & 2027) rely 
 If you use or reference any of these scripts in your work, please acknowledge the following papers:
 
 * Teng et al., "Star Formation Efficiency in Nearby Galaxies Revealed with a New CO-to-H2 Conversion Factor Prescription", 2024, *The Astrophysical Journal (ApJ)*, 961, 42. [[paper]](https://doi.org/10.3847/1538-4357/ad10ae) 
-* Teng et al., "Cross-scale CO-to-H2 Conversion Factor Prescriptions Based on CO Line Properties", 2027, *The Astrophysical Journal (ApJ)*, submitted. [[paper]](https://doi.org/) 
+* Teng et al., "Cross-scale CO-to-H2 Conversion Factor Prescriptions Based on CO Line Properties", 2027, *The Astrophysical Journal (ApJ)*, accepted. [[paper]](https://elthateng.github.io/files/cross_scale_aco_accepted.pdf) 
